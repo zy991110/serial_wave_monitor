@@ -1,0 +1,5 @@
+PyQt5==5.15.4
+PyQt5-sip==12.9.0
+PyQtGraph==0.12.4
+pyserial==3.5
+numpy==1.21.5
